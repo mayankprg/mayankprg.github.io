@@ -185,7 +185,7 @@
 
   const responses = {
     help: 'Commands: <span class="term-cmd">whoami</span>, <span class="term-cmd">experience</span>, <span class="term-cmd">projects</span>, <span class="term-cmd">stack</span>, <span class="term-cmd">contact</span>, <span class="term-cmd">clear</span>',
-    whoami: '<span class="term-accent">Mayank Rawat (@mayankprg)</span> — Full Stack & Forward Deployed Engineer (.NET, Angular, PostgreSQL) & BCA student (Manipal University Jaipur, 2026). Combines stakeholder-driven delivery with AI-native engineering.',
+    whoami: '<span class="term-accent">Mayank Rawat (@mayankprg)</span> — Full Stack & Forward Deployed Engineer (.NET, Angular, PostgreSQL) & BCA graduate (Manipal University Jaipur, Sep 2026). Combines stakeholder-driven delivery with AI-native engineering.',
     experience: '<span class="term-accent">Full Stack Developer @ Sri Datta Group InfoTech (2025–Present)</span> — Enterprise software for Hindustan Aeronautics Limited (HAL): Suggestion Management & multi-level approvals, Policy-Based Auth, Time Estimation, Booking/Clocking, Awards, Patents, and Lookup Master.',
     projects: 'Highlighted builds: <span class="term-accent">CamerPC</span> (Kotlin), <span class="term-accent">Adversarial AI Minimax</span> (Python), <span class="term-accent">Traffic Sign Classifier</span> (CNN), <span class="term-accent">Auctions & Mail</span> (Django/Docker).',
     stack: 'Frontend: Angular, TypeScript, HTML5/CSS3 | Backend: ASP.NET Core, C#, EF Core, Python, Kotlin | DB: PostgreSQL, SQL | AI Tooling: Antigravity/Gemini, GitHub Copilot, ChatGPT Codex, Claude.',
