@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Rawat (@mayankprg) — Full Stack Developer</title>
+  <meta name="description" content="Mayank Rawat — Full Stack Developer (.NET, Angular, PostgreSQL) & Software Engineer building enterprise systems, AI tools, mobile streaming, and full-stack apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-prompt">~/</span><span class="brand-name">mayankprg</span><span class="cursor-blink">_</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Skills</a>
+        <a href="#terminal">Terminal</a>
+        <a href="https://github.com/mayankprg" target="_blank" rel="noopener noreferrer" class="nav-cta">
+          GitHub ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Full Stack &amp; Forward Deployed Engineer · AI-Native Builder</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Mayank Rawat</span>.
+        </h1>
+
+        <p class="hero-typing-line">
+          <span class="mono-muted">&gt;</span>
+          <span id="typed-role" class="typed-text"></span><span class="cursor-blink">|</span>
+        </p>
+
+        <p class="hero-bio">
+          Full Stack &amp; Forward Deployed Engineer building enterprise software with <strong>.NET</strong>,
+          <strong>Angular</strong>, and <strong>PostgreSQL</strong> — pairing stakeholder-driven delivery
+          with modern AI tooling (<strong>Antigravity</strong>, <strong>GitHub Copilot</strong>,
+          <strong>ChatGPT Codex</strong>, and <strong>Claude</strong>) to ship faster and cleaner.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <span class="btn-arrow">↓</span>
+          </a>
+          <a href="https://github.com/mayankprg" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <span>@mayankprg</span>
+          </a>
+          <a href="mailto:mayankrawatprg@gmail.com" class="btn btn-ghost">
+            <span>✉ Email</span>
+          </a>
+          <a href="https://x.com/mayankrawatprg" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <span>𝕏 @mayankrawatprg</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated Code Card -->
+      <div class="hero-code-card reveal" data-tilt>
+        <div class="window-bar">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">profile.ts</span>
+        </div>
+        <pre class="code-block"><code><span class="kw">const</span> <span class="var">engineer</span> <span class="op">=</span> {
+  <span class="prop">name</span>: <span class="str">"Mayank Rawat"</span>,
+  <span class="prop">role</span>: <span class="str">"Full Stack &amp; Forward Deployed"</span>,
+  <span class="prop">coreStack</span>: [
+    <span class="str">"ASP.NET Core / C#"</span>,
+    <span class="str">"Angular / TypeScript"</span>,
+    <span class="str">"PostgreSQL / EF Core"</span>
+  ],
+  <span class="prop">aiTooling</span>: [
+    <span class="str">"Antigravity"</span>, <span class="str">"Copilot"</span>,
+    <span class="str">"ChatGPT Codex"</span>, <span class="str">"Claude"</span>
+  ],
+  <span class="prop">location</span>: <span class="str">"India"</span>
+};</code></pre>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">// EXPERIENCE</span>
+          <h2 class="section-title">Professional Work</h2>
+          <p class="section-subtitle">
+            End-to-end enterprise delivery across frontend UI, backend APIs, workflow engines, and relational databases.
+          </p>
+        </div>
+      </div>
+
+      <article class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <h3 class="exp-role">Full Stack Developer</h3>
+            <p class="exp-company">Sri Datta Group InfoTech · Enterprise Software (HAL Tender)</p>
+          </div>
+          <span class="exp-date">2025 – Present</span>
+        </div>
+
+        <p class="exp-summary">
+          Delivering frontend and backend features for an enterprise application built under a tender for
+          <strong>Hindustan Aeronautics Limited (HAL)</strong> using <strong>.NET</strong>, <strong>Angular</strong>,
+          and <strong>PostgreSQL</strong>.
+        </p>
+
+        <div class="exp-highlights">
+          <div class="exp-item">
+            <h4>Suggestion Management &amp; Multi-Level Workflow</h4>
+            <p>Designed structured &amp; group submissions with cost/improvement tracking and multi-stage approvals (HoD → LCOM → Approval Committee).</p>
+          </div>
+          <div class="exp-item">
+            <h4>Policy-Based Authorization</h4>
+            <p>Implemented project-wide <code>Roles &gt; Policy Groups &gt; Policy Statements</code> with page-level Allow/Deny permissions and deny precedence.</p>
+          </div>
+          <div class="exp-item">
+            <h4>Time Estimation &amp; Booking/Clocking</h4>
+            <p>Built day-based machine/project assignment, time tracking, multi-row deletion, and UI/UX refinements across core operational modules.</p>
+          </div>
+          <div class="exp-item">
+            <h4>Awards, Patents &amp; Reusable Systems</h4>
+            <p>Created Awards &amp; Patents modules, a reusable multi-file upload system, and a centralized Lookup Master for configuration-driven dropdowns.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">// FEATURED WORK</span>
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">
+            Working, curated builds across mobile streaming, adversarial AI, deep learning, audio pipelines, and full-stack web.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Systems &amp; Mobile</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Full-Stack Web</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- CamerPC -->
+        <article class="project-card reveal" data-category="systems" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="project-badge systems">Systems &amp; Mobile</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 class="project-title">CamerPC</h3>
+          <p class="project-desc">
+            Android-to-PC Wi-Fi camera streaming app using hardware-accelerated H.264 (AVC) encoding,
+            conflated Kotlin Channels for zero-freeze background streaming, keyframe-first sync, and
+            CameraX multi-lens zoom (0.6x / 1.0x / 3.0x).
+          </p>
+          <div class="tech-tags">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>CameraX</span>
+            <span>H.264 / AVC</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/mayankprg/CamerPC" target="_blank" rel="noopener noreferrer" class="card-link">
+              View Repository <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Adversarial AI Game Engine (Minimax) -->
+        <article class="project-card reveal" data-category="ai" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="project-badge ai">AI / Algorithms</span>
+            <span class="project-year">0% Loss Rate</span>
+          </div>
+          <h3 class="project-title">Adversarial AI Game Engine</h3>
+          <p class="project-desc">
+            Unbeatable 2-player zero-sum game AI powered by recursive Minimax adversarial search
+            (+1, -1, 0 terminal utility). Uses pure functional state transitions and immutable boards
+            to eliminate opening-move latency across 360k+ state permutations.
+          </p>
+          <div class="tech-tags">
+            <span>Python</span>
+            <span>Minimax</span>
+            <span>State-Space Search</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/mayankprg/tictactoe" target="_blank" rel="noopener noreferrer" class="card-link">
+              View Repository <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Traffic -->
+        <article class="project-card reveal" data-category="ai" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="project-badge ai">Computer Vision</span>
+            <span class="project-year">AI / ML</span>
+          </div>
+          <h3 class="project-title">Traffic Sign Classifier</h3>
+          <p class="project-desc">
+            Convolutional neural network trained on the German Traffic Sign Recognition Benchmark
+            (GTSRB) dataset to classify 43 categories of road signs from raw image data.
+          </p>
+          <div class="tech-tags">
+            <span>Python</span>
+            <span>Deep Learning</span>
+            <span>GTSRB</span>
+            <span>Computer Vision</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/mayankprg/traffic" target="_blank" rel="noopener noreferrer" class="card-link">
+              View Repository <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Auctions & Mail -->
+        <article class="project-card reveal" data-category="web" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top">
+            <span class="project-badge web">Django + Docker</span>
+            <span class="project-year">Web Apps</span>
+          </div>
+          <h3 class="project-title">Auctions &amp; Mail Suite</h3>
+          <p class="project-desc">
+            Containerized full-stack web applications built with Django, JavaScript, Docker, and
+            Nginx — featuring an online bidding marketplace (<em>Auctions</em>) and a single-page
+            asynchronous email client (<em>Mail</em>).
+          </p>
+          <div class="tech-tags">
+            <span>Python / Django</span>
+            <span>JavaScript</span>
+            <span>Docker</span>
+            <span>Nginx</span>
+          </div>
+          <div class="card-footer dual-links">
+            <a href="https://github.com/mayankprg/Auctions" target="_blank" rel="noopener noreferrer" class="card-link">
+              Auctions <span>↗</span>
+            </a>
+            <a href="https://github.com/mayankprg/Mail" target="_blank" rel="noopener noreferrer" class="card-link">
+              Mail <span>↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Credentials Section -->
+    <section id="stack" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">// TOOLKIT &amp; CREDENTIALS</span>
+          <h2 class="section-title">Technical Skills &amp; Education</h2>
+        </div>
+      </div>
+
+      <div class="stack-grid reveal">
+        <div class="stack-group">
+          <h4>Frontend Development</h4>
+          <div class="pill-list">
+            <span class="pill">Angular</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">UI/UX Design</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>Backend &amp; Architecture</h4>
+          <div class="pill-list">
+            <span class="pill">ASP.NET Core</span>
+            <span class="pill">C#</span>
+            <span class="pill">Entity Framework Core</span>
+            <span class="pill">Web API / REST</span>
+            <span class="pill">Python</span>
+            <span class="pill">Kotlin</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>Database &amp; Engineering</h4>
+          <div class="pill-list">
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">Relational Modeling</span>
+            <span class="pill">SQL</span>
+            <span class="pill">Policy-Based Auth</span>
+            <span class="pill">Workflow Systems</span>
+            <span class="pill">Git &amp; Docker</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h4>AI &amp; Agentic Tooling</h4>
+          <div class="pill-list">
+            <span class="pill">Antigravity / Gemini</span>
+            <span class="pill">GitHub Copilot</span>
+            <span class="pill">ChatGPT Codex</span>
+            <span class="pill">Claude</span>
+            <span class="pill">Hugging Face / BERT</span>
+            <span class="pill">AI-Assisted Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="creds-grid reveal">
+        <div class="cred-card">
+          <span class="cred-label">EDUCATION</span>
+          <h4>Bachelor of Computer Applications (BCA)</h4>
+          <p class="cred-org">Manipal University Jaipur · Expected Sep 2026</p>
+        </div>
+        <div class="cred-card">
+          <span class="cred-label">CERTIFICATIONS</span>
+          <ul class="cert-list">
+            <li><strong>Full-Stack Web Development Specialization</strong> — University of London</li>
+            <li><strong>Databases and SQL for Data Science with Python</strong> — IBM</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Terminal Section -->
+    <section id="terminal" class="section">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">// INTERACTIVE SHELL</span>
+          <h2 class="section-title">Query My Profile</h2>
+          <p class="section-subtitle">Click a command below or type your own (<code>help</code>, <code>experience</code>, <code>projects</code>, <code>stack</code>, <code>contact</code>, <code>clear</code>).</p>
+        </div>
+      </div>
+
+      <div class="terminal-box reveal">
+        <div class="window-bar">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">mayankprg@github: ~</span>
+        </div>
+
+        <div id="terminal-output" class="terminal-output" aria-live="polite">
+          <div class="term-line"><span class="term-accent">Welcome to mayankprgOS v2.1.</span> Type <span class="term-cmd">help</span> to see available commands.</div>
+        </div>
+
+        <div class="terminal-quick-cmds">
+          <button type="button" class="quick-cmd" data-cmd="whoami">whoami</button>
+          <button type="button" class="quick-cmd" data-cmd="experience">experience</button>
+          <button type="button" class="quick-cmd" data-cmd="projects">projects</button>
+          <button type="button" class="quick-cmd" data-cmd="stack">stack</button>
+          <button type="button" class="quick-cmd" data-cmd="contact">contact</button>
+          <button type="button" class="quick-cmd" data-cmd="clear">clear</button>
+        </div>
+
+        <form id="terminal-form" class="terminal-input-row">
+          <label for="terminal-input" class="term-prompt">mayankprg@dev:~$</label>
+          <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command..." />
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Crafted with passion by <strong>Mayank Rawat</strong> · <a href="https://github.com/mayankprg" target="_blank" rel="noopener noreferrer">github.com/mayankprg</a> · <a href="mailto:mayankrawatprg@gmail.com">mayankrawatprg@gmail.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
